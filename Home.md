@@ -1,3 +1,7 @@
+---
+
+## File 1: Pose Similarity Analysis
+
 This Python script is a complex program that uses computer vision and machine learning techniques to compare the similarity of body poses in two videos. It's primarily used for exercise form analysis, comparing a user's exercise form to an expert's form. The script uses several libraries, including OpenCV, MediaPipe, NumPy, scikit-learn, pandas, matplotlib, and concurrent.futures.
 
 Here's a breakdown of the main functions:
@@ -26,7 +30,10 @@ Here's a breakdown of the main functions:
 11. **`get_pose_similarity(video_path1, video_path2, exercise)`**: This is the main function that calculates the pose similarity between two videos. It processes each pair of frames from the two videos, calculates the similarity between the poses in each pair of frames, and then plots the similarity scores over time.
 
 
-/divide
+---
+
+## File 2: Exercise Counter
+
 This Python script is designed to analyze a video of a person performing exercises and count the number of repetitions. It supports three types of exercises: squats, push-ups, and pull-ups. The script uses the MediaPipe library for pose estimation.
 
 Here's a breakdown of the main classes and methods:
