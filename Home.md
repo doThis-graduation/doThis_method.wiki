@@ -38,18 +38,25 @@ This Python script is designed to analyze a video of a person performing exercis
 
 Here's a breakdown of the main classes and methods:
 
-Exercise: This is the base class for all exercise types. It initializes the video capture and sets up the parameters for the video writer.
-__init__(self, video_path, output_directory): Initializes the Exercise object with the path to the video and the output directory.
-calculate_angle(self, a, b, c): Calculates the angle between three points. This is used to determine the angle of the joints during the exercise.
-extract_landmarks_from_video(self): This is an abstract method that should be implemented in each subclass to extract pose landmarks from the video.
-Squat, Pushup, Pullup: These are subclasses of the Exercise class. Each class represents a specific type of exercise.
-extract_landmarks_from_video(self): This method extracts pose landmarks from the video, calculates the angle of the joints, and counts the number of repetitions of the exercise. It also saves each repetition to a separate video file.
+1. **`Exercise`**: This is the base class for all exercise types. It initializes the video capture and sets up the parameters for the video writer.
+
+   - **`__init__(self, video_path, output_directory)`**: Initializes the Exercise object with the path to the video and the output directory.
+   
+   - **`calculate_angle(self, a, b, c)`**: Calculates the angle between three points. This is used to determine the angle of the joints during the exercise.
+   
+   - **`extract_landmarks_from_video(self)`**: This is an abstract method that should be implemented in each subclass to extract pose landmarks from the video.
+
+2. **`Squat`, `Pushup`, `Pullup`**: These are subclasses of the Exercise class. Each class represents a specific type of exercise.
+
+   - **`extract_landmarks_from_video(self)`**: This method extracts pose landmarks from the video, calculates the angle of the joints, and counts the number of repetitions of the exercise. It also saves each repetition to a separate video file.
+
 The script uses the following libraries:
 
-OpenCV (cv2): Used for reading and processing video frames.
-MediaPipe: Used for pose estimation.
-NumPy: Used for numerical operations.
-The main() function creates an instance of the Squat class and calls the extract_landmarks_from_video() method to analyze a video of a person performing squats. The path to the video and the output directory are hardcoded in the main() function.
+- **OpenCV (cv2)**: Used for reading and processing video frames.
+- **MediaPipe**: Used for pose estimation.
+- **NumPy**: Used for numerical operations.
+
+The `main()` function creates an instance of the Squat class and calls the `extract_landmarks_from_video()` method to analyze a video of a person performing squats. The path to the video and the output directory are hardcoded in the `main()` function.
 
 
 The script uses the following libraries and APIs:
