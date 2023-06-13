@@ -85,11 +85,11 @@ This module's main function is as below contents.
 
 Here's a breakdown of the main classes and methods:
 
-1. def draw(frame, index)
+1. draw(frame, index)
 This function stores the meaningful body parts of the exercise as landmarks.
 
-2. def calculate_angle(point_A, point_B, point_C):
+2. calculate_angle(point_A, point_B, point_C):
 This function uses the coordinates of the landmark obtained above to obtain the angle of entrapment using three points.
 
-3. def main(frame1, frame2):
+3. main(frame1, frame2):
 This function retrieves and executes the above functions and uses the return value to give feedback to the image and return the advice.
